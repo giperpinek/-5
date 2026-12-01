@@ -1,0 +1,31 @@
+BANKNOTES = [5000, 2000, 1000,  500, 200, 100]
+
+def ploh_bankomat():
+    schet = int(input("Введите сумму для снятия (кратную 100): "))
+    print(f"Выдача {schet} руб.")
+
+    count_5000 = schet // 5000
+    print(f" 5000 руб. х {count_5000} шт." * (count_5000 > 0))
+    schet = schet % 5000
+
+    count_2000 = schet // 2000
+    print(f" 2000 руб. х {count_2000} шт." * (count_2000 > 0))
+    schet = schet % 2000
+
+    count_1000 = schet // 1000
+    print(f" 1000 руб. х {count_1000} шт." * (count_1000 > 0))
+    schet = schet % 1000
+
+    count_500 = schet // 500
+    print(f" 500 руб. х {count_500} шт." * (count_500 > 0))
+    schet = schet % 500
+
+    count_200 = schet // 200
+    print(f" 200 руб. х {count_200} шт." * (count_200 > 0))
+    schet = schet % 200
+
+    count_100 = schet // 100
+    print(f" 100 руб. х {count_100} шт." * (count_100 > 0))
+    schet = schet % 100
+
+ploh_bankomat()
