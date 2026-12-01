@@ -1,0 +1,14 @@
+TAX_RATE = 0.13
+
+def calculate_taxes():
+    """Рассчитываем подоходный налог"""
+    income = float(input("Введите ваш годовой доход: "))
+    tax_amount = income * TAX_RATE
+    net_income = income - tax_amount
+
+    print(f"Общая сумма налога: {income:,.2f}руб.")
+    print(f"Общая сумма расчитанного налога: {tax_amount:,.2f}руб.")
+    print(f"Общая сумма идущая на руки: {net_income:,.2f}руб.")
+
+calculate_taxes()
+
