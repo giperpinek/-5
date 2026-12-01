@@ -1,0 +1,11 @@
+USD_TO_RUB =  95.50
+
+def vvod_i_vivod():
+    dollar = float(input("Введите сумму в долларах: "))
+    rubl = convert_usd_to_rub(dollar)
+    print(f"{dollar:.2f} USD = {rubl:.2f} RUB")
+
+def convert_usd_to_rub(dollar):
+    return dollar * USD_TO_RUB
+
+vvod_i_vivod()
