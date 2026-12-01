@@ -1,0 +1,28 @@
+PRICE_FOR_A_LITER = 49.5
+LITERS_FOR_100KM = 100
+
+def get_trip_data():
+    """Запрашивает у пользователя данные о поездке"""
+    distance_km = float(input("Какое расстояние (в км)? "))
+    ful_est_machine = float(input("Сколько  литров жрет на 100 км машина? "))
+    return distance_km, ful_est_machine
+
+def calculate_trip_cost(distance_km, ful_est_machine):
+    """ Рассчитывает необходимый объем топлива и общую цену поездки. """
+    fuel_needed = distance_km * (ful_est_machine / LITERS_FOR_100KM)
+    totaln_cost = fuel_needed * PRICE_FOR_A_LITER
+    return fuel_needed, totaln_cost
+
+def display_trip_results(fuel_needed, totaln_cost):
+    """Выводит результаты на экран"""
+    print(f"Необходимо бензина: {fuel_needed:.2f} л. ")
+    print(f"Стоимость поездки: {totaln_cost:.2f} руб. ")
+
+def vvod():
+    """ Основная функция программки. """
+    print("--- Калькулятор поездки на такси ---")
+    distance_km, ful_est_machine = get_trip_data()
+    fuel, cost = calculate_trip_cost(distance_km, ful_est_machine)
+    display_trip_results(fuel, cost)
+
+vvod()
