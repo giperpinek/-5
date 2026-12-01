@@ -1,0 +1,7 @@
+def calculate_bmi():
+    Ves, Rost = map(float, input("Введите вес и рост через пробел: ").split())
+
+    VesoRost = Ves / (Rost * Rost)
+    print(f"Ваш ИМТ: {VesoRost:.1f}")
+
+calculate_bmi()
